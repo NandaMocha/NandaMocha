@@ -1,60 +1,39 @@
-# 🌌 Welcome to My Code Galaxy! 🚀
+# Hi, I'm Nanda Mochammad
 
-Hey there, cosmic coder! I'm **Nanda Mochammad**, an iOS Developer who turns coffee into sleek, user-friendly apps. Buckle up and explore my GitHub universe! 🌟
+iOS Engineer and Tech Mentor at Apple Developer Academy, Surabaya. I have 7+ years of experience building production iOS apps across banking, healthcare, education, and HRMS, with 17+ apps shipped. I'm also completing a Master's in Computer Science at Universitas Brawijaya, focused on NLP and Retrieval-Augmented Generation (RAG).
 
 ![Swift](https://img.shields.io/badge/Swift-FA7343?style=flat&logo=swift&logoColor=white)
 ![SwiftUI](https://img.shields.io/badge/SwiftUI-0078D7?style=flat&logo=apple&logoColor=white)
+![UIKit](https://img.shields.io/badge/UIKit-2396F3?style=flat&logo=apple&logoColor=white)
 ![Xcode](https://img.shields.io/badge/Xcode-147EFB?style=flat&logo=xcode&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![RxSwift](https://img.shields.io/badge/RxSwift-B7178C?style=flat&logo=reactivex&logoColor=white)
 
-## 🎉 Who’s This Guy?
+## About
 
-- 📱 **iOS Sorcerer** with **7 years** of spellbinding experience in the IT realm.
-- 🛠 **Tech Stack**: Swift, SwiftUI, MVVM, VIPER – my magic wands for crafting epic apps.
-- 🧼 **Code Mantra**: Clean code or bust! I’m all about **SOLID** and **DRY** principles.
-- ✅ **Testing Ninja**: TDD, Unit Testing, UI Testing – I slay bugs like a pro.
-- 🌍 **Remote Trailblazer**: Coding from anywhere, fueled by coffee and Wi-Fi. ☕
+- Build iOS apps with Swift, SwiftUI, and UIKit, using MVVM and VIPER architectures
+- Write maintainable code guided by SOLID and DRY principles
+- Practice TDD with unit and UI testing
+- Mentor developers through Challenge-Based Learning at Apple Developer Academy
+- Research NLP and RAG, including automated essay scoring for Indonesian text
 
-## 🧰 My Tech Toolbox
+## Tech Stack
 
-```
-+-------------------+   +-------------------+
-|     iOS Mantra    |   |  AI - NLP Mantra  |
-|  Swift   SwiftUI  |   |  Colab   Jupyter  |
-|  Xcode   UIKit    |   |  OpenAI  Python   |
-|  MVVM    VIPER    |   |  ......  ......   |
-|  TDD     Combine  |   |  ......  ......   |
-+-------------------+   +-------------------+
-```
+| Area | Tools |
+|---|---|
+| iOS | Swift, SwiftUI, UIKit, Combine, RxSwift, SwiftData |
+| Architecture | MVVM, VIPER, Clean Architecture |
+| Testing | XCTest, Swift Testing, TDD |
+| Backend & Data | Firebase, CloudKit |
+| AI / NLP | Python, Jupyter, Google Colab, OpenAI API |
 
-## 🔥 GitHub Streak of Awesomeness
+## GitHub Stats
 
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=NandaMocha&theme=dark&hide_border=true)
 
+## Connect
 
-## 🎯 Fun Facts About Me
+- LinkedIn: [linkedin.com/in/your-profile](https://linkedin.com/in/your-profile)
+- Email: [nanda.mocha@gmail.com](mailto:nanda.mocha@gmail.com)
 
-- 🚀 I once debugged a crash *while* sipping coffee... and didn’t spill a drop!
-- 🎮 Secret hobby: Building mini-games in SwiftUI for funsies.
-- 🧠 Motto: *“If the code isn’t clean, is it even code?”*
-
-## 💬 Dev Wisdom of the Day
-
-> "Code is like a good joke: it only works if it’s clean and well-delivered." 😜
-
-*Feeling inspired? Drop a ⭐ on my repos or fork something to add your own twist!*
-
-## 🌈 Let’s Connect!
-
-- 📧 Ping me on GitHub (email’s so last century, right?).
-- 🐦 Catch my coding rants in the dev multiverse.
-- 💻 Want to collab? I’m game for building the next big app or just geeking out over SwiftUI.
-
-> ✨ **Pro Tip**: Life’s too short for bad code. Let’s make it clean, fun, and functional!
-
-Thanks for zooming into my GitHub galaxy! Let’s code something out-of-this-world together. 🚀
-
----
-
-© 2025 NandaMochammad, Inc. 😎 *Powered by caffeine and clean code.*
+Open to collaboration on iOS projects and applied AI work.
