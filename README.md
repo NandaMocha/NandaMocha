@@ -27,13 +27,9 @@ iOS Engineer and Tech Mentor at Apple Developer Academy, Surabaya. I have 7+ yea
 | Backend & Data | Firebase, CloudKit |
 | AI / NLP | Python, Jupyter, Google Colab, OpenAI API |
 
-## GitHub Stats
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=NandaMocha&theme=dark&hide_border=true)
-
 ## Connect
 
-- LinkedIn: [linkedin.com/in/your-profile](https://linkedin.com/in/your-profile)
+- LinkedIn: [linkedin.com/in/nandamochammad](https://linkedin.com/in/nandamochammad)
 - Email: [nanda.mocha@gmail.com](mailto:nanda.mocha@gmail.com)
 
 Open to collaboration on iOS projects and applied AI work.
