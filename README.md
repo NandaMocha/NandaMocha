@@ -17,4 +17,4 @@ Experienced iOS Engineer and Tech Mentor at Apple Developer Academy, Surabaya. I
 - LinkedIn: [linkedin.com/in/nandamochammad](https://linkedin.com/in/nandamochammad)
 - Email: [nanda.mocha@gmail.com](mailto:nanda.mocha@gmail.com)
 
-Open to collaboration on iOS projects and applied AI work.
+Open to collaboration on projects and applied AI work.
